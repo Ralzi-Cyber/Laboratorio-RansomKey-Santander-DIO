@@ -1,0 +1,5 @@
+[Key.left] [Key.left] [Key.right]
+[Key.enter]
+[ESC]
+Este é um registro fictício para demonstração.
+Não contém dados de pessoas reais.
